@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BW 2026 – Übereinstimmungsmatrix</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html,body{height:100%;margin:0;overflow:hidden}
+body{
+  font-family:'Source Sans 3','Source Sans Pro',system-ui,sans-serif;
+  background:#fafaf9;color:#1a1a1a;
+  display:flex;flex-direction:column;
+}
+.topbar{
+  flex-shrink:0;
+  padding:24px 24px 0;
+  background:#fafaf9;
+}
+h1{font-size:28px;font-weight:700;margin:0 0 4px;letter-spacing:-.02em}
+.sub{font-size:15px;color:#6b7280;margin:0 0 16px}
+.legend{
+  display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:#6b7280;
+  margin-bottom:16px;align-items:center;
+}
+.legend-swatch{
+  display:inline-block;width:18px;height:18px;border-radius:3px;
+  vertical-align:middle;margin-right:4px;border:1px solid #e0e0e0;
+}
+.card{
+  flex:1;min-height:0;
+  margin:0 24px 8px;
+  background:#fff;border-radius:12px;border:1px solid #e5e5e5;
+  box-shadow:0 1px 3px rgba(0,0,0,.04);
+  display:flex;flex-direction:column;overflow:hidden;
+}
+.scroll{
+  flex:1;min-height:0;
+  overflow:auto;-webkit-overflow-scrolling:touch;
+}
+.scroll::-webkit-scrollbar{width:10px;height:10px}
+.scroll::-webkit-scrollbar-track{background:#f0efef;border-radius:5px}
+.scroll::-webkit-scrollbar-thumb{background:#c0bfbf;border-radius:5px}
+.scroll::-webkit-scrollbar-thumb:hover{background:#a0a0a0}
+table{
+  border-collapse:separate;border-spacing:0;
+  margin:16px auto;
+}
+th,td{
+  padding:10px 6px;text-align:center;vertical-align:middle;
+  white-space:nowrap;
+}
+.badge{
+  display:inline-block;padding:3px 10px;border-radius:4px;
+  font-size:11px;font-weight:700;white-space:nowrap;
+}
+thead{position:sticky;top:0;z-index:4}
+thead th{background:#f5f5f4}
+.corner{position:sticky;left:0;z-index:5}
+.ch{padding-bottom:12px;border-left:2px dashed #e0e0e0}
+.rh{
+  text-align:right;padding-right:12px;
+  background:#f5f5f4;
+  position:sticky;left:0;z-index:2;
+}
+.cell{
+  font-weight:700;font-size:14px;
+  font-variant-numeric:tabular-nums;
+  min-width:62px;
+  border-radius:4px;
+  border:1px solid rgba(0,0,0,.04);
+  border-left:2px dashed #e0e0e0;
+  transition:transform .12s,box-shadow .12s;
+  cursor:default;
+}
+.empty{border-left:2px dashed #e0e0e0}
+.cell:hover{
+  transform:scale(1.08);
+  box-shadow:0 2px 8px rgba(0,0,0,.12);
+  z-index:1;position:relative;
+}
+.foot{
+  padding:6px 20px;font-size:11px;
+  color:#bbb;text-align:center;
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <h1>Wer sich inhaltlich wirklich nahe steht</h1>
+  <p class="sub">Prozentuale &Uuml;bereinstimmung der Antworten der 21 Parteien auf die 38 Wahl-O-Mat-Thesen (Cityblock).</p>
+  <div class="legend">
+    <span><span class="legend-swatch" style="background:#e8f5e9"></span>76&ndash;100&thinsp;%</span>
+    <span><span class="legend-swatch" style="background:#c8e6c9"></span>51&ndash;75&thinsp;%</span>
+    <span><span class="legend-swatch" style="background:#fff3e0"></span>26&ndash;50&thinsp;%</span>
+    <span><span class="legend-swatch" style="background:#ffebee"></span>0&ndash;25&thinsp;%</span>
+  </div>
+</div>
+<div class="card">
+  <div class="scroll">
+    <table>
+      <thead><tr><th class="corner"></th><th class="ch"><span class="badge" style="background:#64A12D;color:#fff">GRÜNE</span></th><th class="ch"><span class="badge" style="background:#000;color:#fff">CDU</span></th><th class="ch"><span class="badge" style="background:#E3000F;color:#fff">SPD</span></th><th class="ch"><span class="badge" style="background:#FFED00;color:#333">FDP</span></th><th class="ch"><span class="badge" style="background:#009EE0;color:#fff">AfD</span></th><th class="ch"><span class="badge" style="background:#BE3075;color:#fff">Die Linke</span></th><th class="ch"><span class="badge" style="background:#FF8800;color:#fff">FREIE WÄHLER</span></th><th class="ch"><span class="badge" style="background:#B5152B;color:#fff">Die PARTEI</span></th><th class="ch"><span class="badge" style="background:#E0A030;color:#fff">dieBasis</span></th><th class="ch"><span class="badge" style="background:#00A650;color:#fff">KlimalisteBW</span></th><th class="ch"><span class="badge" style="background:#F58220;color:#fff">ÖDP</span></th><th class="ch"><span class="badge" style="background:#502379;color:#fff">Volt</span></th><th class="ch"><span class="badge" style="background:#003B80;color:#fff">Bündnis C</span></th><th class="ch"><span class="badge" style="background:#00B4D8;color:#fff">PdH</span></th><th class="ch"><span class="badge" style="background:#778;color:#fff">Verjüngungsforschung</span></th><th class="ch"><span class="badge" style="background:#8B1A4A;color:#fff">BSW</span></th><th class="ch"><span class="badge" style="background:#D4A843;color:#fff">Die Gerechtigkeitspartei</span></th><th class="ch"><span class="badge" style="background:#6B8E23;color:#fff">PDR</span></th><th class="ch"><span class="badge" style="background:#4169E1;color:#fff">PdF</span></th><th class="ch"><span class="badge" style="background:#006400;color:#fff">Tierschutzpartei</span></th></tr></thead>
+      <tbody>
+<tr><th class="rh"><span class="badge" style="background:#000;color:#fff">CDU</span></th><td class="cell" data-v="57">57&thinsp;%</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
+<tr><th class="rh"><span class="badge" style="background:#E3000F;color:#fff">SPD</span></th><td class="cell" data-v="88">88&thinsp;%</td><td class="cell" data-v="55">55&thinsp;%</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
+<tr><th class="rh"><span class="badge" style="background:#FFED00;color:#333">FDP</span></th><td class="cell" data-v="45">45&thinsp;%</td><td class="cell" data-v="78">78&thinsp;%</td><td class="cell" data-v="43">43&thinsp;%</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
+<tr><th class="rh"><span class="badge" style="background:#009EE0;color:#fff">AfD</span></th><td class="cell" data-v="36">36&thinsp;%</td><td class="cell" data-v="68">68&thinsp;%</td><td class="cell" data-v="32">32&thinsp;%</td><td class="cell" data-v="70">70&thinsp;%</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
+<tr><th class="rh"><span class="badge" style="background:#BE3075;color:#fff">Die Linke</span></th><td class="cell" data-v="72">72&thinsp;%</td><td class="cell" data-v="29">29&thinsp;%</td><td class="cell" data-v="74">74&thinsp;%</td><td class="cell" data-v="22">22&thinsp;%</td><td class="cell" data-v="8">8&thinsp;%</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
+<tr><th class="rh"><span class="badge" style="background:#FF8800;color:#fff">FREIE WÄHLER</span></th><td class="cell" data-v="61">61&thinsp;%</td><td class="cell" data-v="80">80&thinsp;%</td><td class="cell" data-v="57">57&thinsp;%</td><td class="cell" data-v="74">74&thinsp;%</td><td class="cell" data-v="64">64&thinsp;%</td><td class="cell" data-v="41">41&thinsp;%</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
+<tr><th class="rh"><span class="badge" style="background:#B5152B;color:#fff">Die PARTEI</span></th><td class="cell" data-v="72">72&thinsp;%</td><td class="cell" data-v="45">45&thinsp;%</td><td class="cell" data-v="68">68&thinsp;%</td><td class="cell" data-v="38">38&thinsp;%</td><td class="cell" data-v="24">24&thinsp;%</td><td class="cell" data-v="84">84&thinsp;%</td><td class="cell" data-v="54">54&thinsp;%</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
+<tr><th class="rh"><span class="badge" style="background:#E0A030;color:#fff">dieBasis</span></th><td class="cell" data-v="46">46&thinsp;%</td><td class="cell" data-v="50">50&thinsp;%</td><td class="cell" data-v="37">37&thinsp;%</td><td class="cell" data-v="41">41&thinsp;%</td><td class="cell" data-v="55">55&thinsp;%</td><td class="cell" data-v="50">50&thinsp;%</td><td class="cell" data-v="51">51&thinsp;%</td><td class="cell" data-v="58">58&thinsp;%</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
+<tr><th class="rh"><span class="badge" style="background:#00A650;color:#fff">KlimalisteBW</span></th><td class="cell" data-v="74">74&thinsp;%</td><td class="cell" data-v="36">36&thinsp;%</td><td class="cell" data-v="70">70&thinsp;%</td><td class="cell" data-v="32">32&thinsp;%</td><td class="cell" data-v="17">17&thinsp;%</td><td class="cell" data-v="91">91&thinsp;%</td><td class="cell" data-v="47">47&thinsp;%</td><td class="cell" data-v="80">80&thinsp;%</td><td class="cell" data-v="49">49&thinsp;%</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
+<tr><th class="rh"><span class="badge" style="background:#F58220;color:#fff">ÖDP</span></th><td class="cell" data-v="57">57&thinsp;%</td><td class="cell" data-v="61">61&thinsp;%</td><td class="cell" data-v="55">55&thinsp;%</td><td class="cell" data-v="49">49&thinsp;%</td><td class="cell" data-v="45">45&thinsp;%</td><td class="cell" data-v="61">61&thinsp;%</td><td class="cell" data-v="51">51&thinsp;%</td><td class="cell" data-v="68">68&thinsp;%</td><td class="cell" data-v="63">63&thinsp;%</td><td class="cell" data-v="64">64&thinsp;%</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
+<tr><th class="rh"><span class="badge" style="background:#502379;color:#fff">Volt</span></th><td class="cell" data-v="82">82&thinsp;%</td><td class="cell" data-v="46">46&thinsp;%</td><td class="cell" data-v="78">78&thinsp;%</td><td class="cell" data-v="39">39&thinsp;%</td><td class="cell" data-v="25">25&thinsp;%</td><td class="cell" data-v="83">83&thinsp;%</td><td class="cell" data-v="55">55&thinsp;%</td><td class="cell" data-v="70">70&thinsp;%</td><td class="cell" data-v="46">46&thinsp;%</td><td class="cell" data-v="84">84&thinsp;%</td><td class="cell" data-v="57">57&thinsp;%</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
+<tr><th class="rh"><span class="badge" style="background:#003B80;color:#fff">Bündnis C</span></th><td class="cell" data-v="41">41&thinsp;%</td><td class="cell" data-v="68">68&thinsp;%</td><td class="cell" data-v="39">39&thinsp;%</td><td class="cell" data-v="67">67&thinsp;%</td><td class="cell" data-v="84">84&thinsp;%</td><td class="cell" data-v="21">21&thinsp;%</td><td class="cell" data-v="62">62&thinsp;%</td><td class="cell" data-v="32">32&thinsp;%</td><td class="cell" data-v="55">55&thinsp;%</td><td class="cell" data-v="30">30&thinsp;%</td><td class="cell" data-v="53">53&thinsp;%</td><td class="cell" data-v="30">30&thinsp;%</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
+<tr><th class="rh"><span class="badge" style="background:#00B4D8;color:#fff">PdH</span></th><td class="cell" data-v="68">68&thinsp;%</td><td class="cell" data-v="43">43&thinsp;%</td><td class="cell" data-v="67">67&thinsp;%</td><td class="cell" data-v="42">42&thinsp;%</td><td class="cell" data-v="28">28&thinsp;%</td><td class="cell" data-v="80">80&thinsp;%</td><td class="cell" data-v="55">55&thinsp;%</td><td class="cell" data-v="75">75&thinsp;%</td><td class="cell" data-v="49">49&thinsp;%</td><td class="cell" data-v="76">76&thinsp;%</td><td class="cell" data-v="62">62&thinsp;%</td><td class="cell" data-v="84">84&thinsp;%</td><td class="cell" data-v="38">38&thinsp;%</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
+<tr><th class="rh"><span class="badge" style="background:#778;color:#fff">Verjüngungsforschung</span></th><td class="cell" data-v="51">51&thinsp;%</td><td class="cell" data-v="53">53&thinsp;%</td><td class="cell" data-v="53">53&thinsp;%</td><td class="cell" data-v="54">54&thinsp;%</td><td class="cell" data-v="53">53&thinsp;%</td><td class="cell" data-v="50">50&thinsp;%</td><td class="cell" data-v="59">59&thinsp;%</td><td class="cell" data-v="53">53&thinsp;%</td><td class="cell" data-v="53">53&thinsp;%</td><td class="cell" data-v="54">54&thinsp;%</td><td class="cell" data-v="55">55&thinsp;%</td><td class="cell" data-v="51">51&thinsp;%</td><td class="cell" data-v="55">55&thinsp;%</td><td class="cell" data-v="54">54&thinsp;%</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
+<tr><th class="rh"><span class="badge" style="background:#8B1A4A;color:#fff">BSW</span></th><td class="cell" data-v="59">59&thinsp;%</td><td class="cell" data-v="71">71&thinsp;%</td><td class="cell" data-v="55">55&thinsp;%</td><td class="cell" data-v="67">67&thinsp;%</td><td class="cell" data-v="53">53&thinsp;%</td><td class="cell" data-v="47">47&thinsp;%</td><td class="cell" data-v="67">67&thinsp;%</td><td class="cell" data-v="61">61&thinsp;%</td><td class="cell" data-v="71">71&thinsp;%</td><td class="cell" data-v="46">46&thinsp;%</td><td class="cell" data-v="66">66&thinsp;%</td><td class="cell" data-v="54">54&thinsp;%</td><td class="cell" data-v="58">58&thinsp;%</td><td class="cell" data-v="59">59&thinsp;%</td><td class="cell" data-v="53">53&thinsp;%</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
+<tr><th class="rh"><span class="badge" style="background:#D4A843;color:#fff">Die Gerechtigkeitspartei</span></th><td class="cell" data-v="57">57&thinsp;%</td><td class="cell" data-v="68">68&thinsp;%</td><td class="cell" data-v="55">55&thinsp;%</td><td class="cell" data-v="67">67&thinsp;%</td><td class="cell" data-v="58">58&thinsp;%</td><td class="cell" data-v="39">39&thinsp;%</td><td class="cell" data-v="59">59&thinsp;%</td><td class="cell" data-v="53">53&thinsp;%</td><td class="cell" data-v="55">55&thinsp;%</td><td class="cell" data-v="43">43&thinsp;%</td><td class="cell" data-v="71">71&thinsp;%</td><td class="cell" data-v="46">46&thinsp;%</td><td class="cell" data-v="63">63&thinsp;%</td><td class="cell" data-v="57">57&thinsp;%</td><td class="cell" data-v="58">58&thinsp;%</td><td class="cell" data-v="71">71&thinsp;%</td><td class="empty"></td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
+<tr><th class="rh"><span class="badge" style="background:#6B8E23;color:#fff">PDR</span></th><td class="cell" data-v="49">49&thinsp;%</td><td class="cell" data-v="55">55&thinsp;%</td><td class="cell" data-v="50">50&thinsp;%</td><td class="cell" data-v="46">46&thinsp;%</td><td class="cell" data-v="45">45&thinsp;%</td><td class="cell" data-v="58">58&thinsp;%</td><td class="cell" data-v="54">54&thinsp;%</td><td class="cell" data-v="66">66&thinsp;%</td><td class="cell" data-v="68">68&thinsp;%</td><td class="cell" data-v="54">54&thinsp;%</td><td class="cell" data-v="68">68&thinsp;%</td><td class="cell" data-v="51">51&thinsp;%</td><td class="cell" data-v="47">47&thinsp;%</td><td class="cell" data-v="54">54&thinsp;%</td><td class="cell" data-v="66">66&thinsp;%</td><td class="cell" data-v="66">66&thinsp;%</td><td class="cell" data-v="58">58&thinsp;%</td><td class="empty"></td><td class="empty"></td><td class="empty"></td></tr>
+<tr><th class="rh"><span class="badge" style="background:#4169E1;color:#fff">PdF</span></th><td class="cell" data-v="66">66&thinsp;%</td><td class="cell" data-v="59">59&thinsp;%</td><td class="cell" data-v="64">64&thinsp;%</td><td class="cell" data-v="61">61&thinsp;%</td><td class="cell" data-v="46">46&thinsp;%</td><td class="cell" data-v="62">62&thinsp;%</td><td class="cell" data-v="66">66&thinsp;%</td><td class="cell" data-v="62">62&thinsp;%</td><td class="cell" data-v="49">49&thinsp;%</td><td class="cell" data-v="66">66&thinsp;%</td><td class="cell" data-v="67">67&thinsp;%</td><td class="cell" data-v="76">76&thinsp;%</td><td class="cell" data-v="49">49&thinsp;%</td><td class="cell" data-v="74">74&thinsp;%</td><td class="cell" data-v="59">59&thinsp;%</td><td class="cell" data-v="70">70&thinsp;%</td><td class="cell" data-v="57">57&thinsp;%</td><td class="cell" data-v="57">57&thinsp;%</td><td class="empty"></td><td class="empty"></td></tr>
+<tr><th class="rh"><span class="badge" style="background:#006400;color:#fff">Tierschutzpartei</span></th><td class="cell" data-v="72">72&thinsp;%</td><td class="cell" data-v="29">29&thinsp;%</td><td class="cell" data-v="74">74&thinsp;%</td><td class="cell" data-v="20">20&thinsp;%</td><td class="cell" data-v="11">11&thinsp;%</td><td class="cell" data-v="97">97&thinsp;%</td><td class="cell" data-v="41">41&thinsp;%</td><td class="cell" data-v="82">82&thinsp;%</td><td class="cell" data-v="50">50&thinsp;%</td><td class="cell" data-v="88">88&thinsp;%</td><td class="cell" data-v="63">63&thinsp;%</td><td class="cell" data-v="80">80&thinsp;%</td><td class="cell" data-v="24">24&thinsp;%</td><td class="cell" data-v="78">78&thinsp;%</td><td class="cell" data-v="53">53&thinsp;%</td><td class="cell" data-v="47">47&thinsp;%</td><td class="cell" data-v="39">39&thinsp;%</td><td class="cell" data-v="61">61&thinsp;%</td><td class="cell" data-v="59">59&thinsp;%</td><td class="empty"></td></tr>
+<tr><th class="rh"><span class="badge" style="background:#1B3A5C;color:#fff">WerteUnion</span></th><td class="cell" data-v="33">33&thinsp;%</td><td class="cell" data-v="71">71&thinsp;%</td><td class="cell" data-v="32">32&thinsp;%</td><td class="cell" data-v="78">78&thinsp;%</td><td class="cell" data-v="82">82&thinsp;%</td><td class="cell" data-v="11">11&thinsp;%</td><td class="cell" data-v="62">62&thinsp;%</td><td class="cell" data-v="26">26&thinsp;%</td><td class="cell" data-v="50">50&thinsp;%</td><td class="cell" data-v="20">20&thinsp;%</td><td class="cell" data-v="50">50&thinsp;%</td><td class="cell" data-v="22">22&thinsp;%</td><td class="cell" data-v="79">79&thinsp;%</td><td class="cell" data-v="30">30&thinsp;%</td><td class="cell" data-v="55">55&thinsp;%</td><td class="cell" data-v="61">61&thinsp;%</td><td class="cell" data-v="71">71&thinsp;%</td><td class="cell" data-v="50">50&thinsp;%</td><td class="cell" data-v="46">46&thinsp;%</td><td class="cell" data-v="13">13&thinsp;%</td></tr>
+
+      </tbody>
+    </table>
+    <p class="foot">Daten: Wahl-O-Mat / bpb &middot; Landtagswahl BW 8. M&auml;rz 2026 &middot; Berechnung nach Cityblock-Methode</p>
+  </div>
+</div>
+<script>
+// Color cells by value
+document.querySelectorAll('.cell').forEach(el => {
+  const v = parseInt(el.dataset.v);
+  let bg, fg;
+  if (v >= 76) { bg='#e8f5e9'; fg='#1b5e20'; }
+  else if (v >= 51) { bg='#c8e6c9'; fg='#2e7d32'; }
+  else if (v >= 26) { bg='#fff3e0'; fg='#e65100'; }
+  else { bg='#ffebee'; fg='#b71c1c'; }
+  el.style.background = bg;
+  el.style.color = fg;
+});
+</script>
+</body>
+</html>
