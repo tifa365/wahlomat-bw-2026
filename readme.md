@@ -1,5 +1,7 @@
 # Wahl-O-Mat Landtagswahl Baden-Württemberg 2026
 
+![Parteienvergleich](parteienvergleich_screenshot.png)
+
 Daten des Wahl-O-Mat zur Landtagswahl in Baden-Württemberg am 8. März 2026.
 
 Quelle: https://www.wahl-o-mat.de/bw2026/
